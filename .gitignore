@@ -1,0 +1,8 @@
+node_modules/
+frontend/dist/
+build/bin/
+*.exe
+*.syso
+logo.jpg
+logo.jpeg
+logo.png
